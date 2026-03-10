@@ -205,3 +205,37 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ไฟล์วิดีโอ
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ไฟล์ภาพ
+*.jpg
+*.png
+*.gif
+*.svg
+*.bmp
+*.webp
+
+# ไฟล์แคช/เทมเพลต
+*.cache
+*.thumbnail
+*.tmp
+*.bak
+*.swp
+*.~*
+
+# โฟลเดอร์ที่เก็บสื่อ
+media/
+uploads/
+static/videos/
+static/images/
+
+# ไฟล์โปรแกรมแก้ไขภาพ
+*.psd
+*.xcf
+*.tiff
+*.raw
